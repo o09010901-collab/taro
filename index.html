@@ -1,0 +1,75 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Индивидуальные расклады на Таро | Без созвонов</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+:root { --bg: #0D191A; --card: rgba(255,255,255,0.04); --text: #F4EFE6; --muted: #B8C4C2; --gold: #D8B46C; --gold-l: #F0D59B; --gold-d: #A6823E; --brd: rgba(216,180,108,0.28); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Montserrat', sans-serif; background: radial-gradient(circle at 50% 0%, #1B3B3A 0%, #0D191A 65%, #080F10 100%); color: var(--text); line-height: 1.7; padding: 24px 16px; min-height: 100vh; }
+.container { max-width: 740px; margin: 20px auto; background: var(--card); backdrop-filter: blur(12px); padding: 48px 40px; border-radius: 24px; border: 1px solid var(--brd); box-shadow: 0 25px 60px rgba(0,0,0,0.45); }
+header { text-align: center; margin-bottom: 36px; padding-bottom: 28px; border-bottom: 1px solid var(--brd); }
+.symbols { color: var(--gold); font-size: 18px; letter-spacing: 12px; margin-bottom: 12px; }
+.badge { display: inline-block; background: rgba(216,180,108,0.12); color: var(--gold-l); border: 1px solid var(--brd); font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; padding: 6px 16px; border-radius: 30px; margin-bottom: 18px; }
+h1 { font-family: 'Cormorant Garamond', serif; font-size: 36px; line-height: 1.2; margin-bottom: 16px; }
+.subtitle { font-size: 15.5px; color: var(--muted); max-width: 560px; margin: 0 auto; }
+section { margin-bottom: 32px; }
+h2 { font-family: 'Cormorant Garamond', serif; font-size: 27px; margin-bottom: 14px; color: var(--gold-l); }
+p { margin-bottom: 14px; font-size: 15.5px; }
+.info-box { background: linear-gradient(135deg, rgba(27,59,58,0.6), rgba(16,36,37,0.8)); border: 1px solid var(--brd); padding: 24px 26px; border-radius: 18px; margin-bottom: 32px; }
+.steps { list-style: none; counter-reset: step; }
+.steps li { position: relative; padding: 16px 18px 16px 60px; margin-bottom: 14px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.07); border-radius: 14px; }
+.steps li::before { counter-increment: step; content: counter(step); position: absolute; left: 16px; top: 18px; width: 30px; height: 30px; background: linear-gradient(135deg, var(--gold), var(--gold-d)); color: #0D191A; border-radius: 50%; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.steps strong { color: var(--gold-l); }
+.price-card { border: 1px solid var(--gold); border-radius: 22px; padding: 34px 26px; text-align: center; background: linear-gradient(180deg, rgba(216,180,108,0.12), rgba(13,25,26,0.6)); margin-top: 36px; }
+.price-tag { font-family: 'Cormorant Garamond', serif; font-size: 46px; font-weight: 700; color: var(--gold-l); line-height: 1.1; margin-bottom: 6px; }
+.price-note { font-size: 14px; color: var(--muted); margin-bottom: 22px; }
+.features { list-style: none; text-align: left; max-width: 440px; margin: 0 auto 28px auto; }
+.features li { padding: 8px 0; font-size: 15px; display: flex; border-bottom: 1px solid rgba(255,255,255,0.06); }
+.features li:last-child { border-bottom: none; }
+.features li::before { content: "✧"; color: var(--gold); margin-right: 12px; }
+.btn { display: inline-block; background: linear-gradient(135deg, var(--gold-l), var(--gold), var(--gold-d)); color: #0D191A; text-decoration: none; font-size: 16px; font-weight: 600; padding: 17px 38px; border-radius: 50px; box-shadow: 0 8px 25px rgba(216,180,108,0.35); transition: 0.2s; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(216,180,108,0.5); }
+footer { text-align: center; margin-top: 28px; font-size: 13px; color: var(--muted); opacity: 0.8; }
+@media (max-width: 600px) { .container { padding: 28px 18px; } h1 { font-size: 29px; } .btn { width: 100%; } }
+</style>
+</head>
+<body>
+<div class="container">
+<header>
+<div class="symbols">☽ ✦ ☾</div>
+<div class="badge">Таро-навигация и самопознание</div>
+<h1>Индивидуальный расклад на Таро: глубокий разбор вашей ситуации без созвонов</h1>
+<p class="subtitle">Бережный взгляд со стороны, когда внутри накапливается тревога, а привычная логика не дает ответа.</p>
+</header>
+<section><p>Карты Таро помогают подсветить скрытые мотивы, разобраться в себе и увидеть возможные сценарии развития событий. Я использую карты как инструмент самопознания и поиска внутренних опор — без запугивания и фатализма.</p></section>
+<section class="info-box">
+<h2>Почему формат в записи — это удобно?</h2>
+<p style="margin-bottom:0;">Вам не нужно подстраиваться под конкретное время, искать тихое место для видеозвонка или волноваться в моменте. Вы получаете готовый, вдумчивый разбор, к которому можно вернуться в спокойной обстановке, переслушать или перечитать важные инсайты спустя время.</p>
+</section>
+<section>
+<h2>Как проходит работа</h2>
+<ol class="steps">
+<li><strong>Ваш запрос.</strong> Вы пишете мне в MAX, кратко описываете свою ситуацию и формулируете вопрос (отношения, работа, финансы, сложный выбор или внутреннее состояние).</li>
+<li><strong>Работа с картами.</strong> Я провожу расклад, глубоко анализирую каждую позицию и записываю для вас подробный ответ (аудиосообщением или в текстовом формате — по вашему выбору), прикрепляя фото выпавших карт.</li>
+<li><strong>Обратная связь.</strong> После того как вы изучите расклад, у вас будет возможность задать <strong>один дополнительный уточняющий вопрос</strong> по теме, чтобы не осталось недосказанности.</li>
+</ol>
+</section>
+<div class="price-card">
+<div class="price-tag">1000 ₽</div>
+<div class="price-note">Единая стоимость для любого вашего вопроса</div>
+<ul class="features">
+<li>Подробный разбор ситуации по картам в записи</li>
+<li>Фотография выпавшего расклада</li>
+<li>Ответ на 1 дополнительный уточняющий вопрос</li>
+<li>Готовность расклада — в течение 24 часов</li>
+</ul>
+<a href="https://max.ru/u/f9LHodD0cOLLlyZlovpvOoIxrSdJmSBoYw62K4Pbof83bkeJRYu4zYJMLsc" target="_blank" class="btn">Заказать расклад в MAX</a>
+</div>
+<footer><p>✦ Конфиденциально и бережно • Формат работы онлайн в записи ✦</p></footer>
+</div>
+</body>
+</html>
